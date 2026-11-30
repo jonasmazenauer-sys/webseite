@@ -77,7 +77,10 @@
 .handle:hover{text-decoration:underline;text-decoration-thickness:4px;text-underline-offset:8px}
 .contact-list{display:flex;flex-wrap:wrap;gap:16px;margin-top:30px}
 #musik .sheet{position:relative}
-.c-vinyl{position:absolute;width:170px;right:-50px;top:-100px;animation:spinv 6s linear infinite;pointer-events:none;
+.streams{display:flex;flex-wrap:wrap;gap:14px;margin-top:6px}
+.streams .btn{justify-content:center}
+@media (max-width:560px){.streams .btn{flex:1 1 100%}}
+.c-vinyl{position:absolute;width:150px;right:-60px;top:-140px;animation:spinv 6s linear infinite;pointer-events:none;
   filter:drop-shadow(3px 0 0 #fff) drop-shadow(-3px 0 0 #fff) drop-shadow(0 3px 0 #fff) drop-shadow(0 -3px 0 #fff) drop-shadow(9px 12px 0 rgba(0,0,0,.55))}
 .wa-vinyl{right:-20px;bottom:-22px;font-size:24px;transform:rotate(-3deg)}
 @keyframes spinv{to{transform:rotate(360deg)}}
@@ -182,9 +185,13 @@
         <span class="wa wa-vinyl" aria-hidden="true">DIE ERDE IST EINE SCHALLPLATTE</span>
         <h2 id="musik-title">Musik</h2>
         <div class="copy">
-          <p>Songs, Beats und Ausschnitte aus dem Studio landen zuerst auf Instagram. Folg mir dort, dann verpasst du nichts.</p>
-          <p><a class="btn" href="https://www.instagram.com/reudigerjonas/" target="_blank" rel="noopener">Auf Instagram anhören</a></p>
-          <!-- HIER SPÄTER RELEASES EINFÜGEN, z. B. Spotify-, SoundCloud- oder YouTube-Embed -->
+          <p>Hör meine Songs dort, wo du am liebsten Musik hörst. Neues und Ausschnitte aus dem Studio gibt es zuerst auf Instagram.</p>
+          <div class="streams">
+            <a class="btn" href="https://open.spotify.com/intl-de/artist/5R0znwZeUbywQrbZOLbQo7" target="_blank" rel="noopener">Auf Spotify anhören</a>
+            <a class="btn" href="https://music.apple.com/ru/artist/reudiger-jonas/1720833956" target="_blank" rel="noopener">Auf Apple Music anhören</a>
+            <a class="btn" href="https://soundcloud.com/user-346492315" target="_blank" rel="noopener">Auf SoundCloud anhören</a>
+            <a class="btn ghost" href="https://www.instagram.com/reudigerjonas/" target="_blank" rel="noopener">Instagram</a>
+          </div>
         </div>
       </div>
     </section>
@@ -204,6 +211,7 @@
 
   <footer class="foot">
     <span>© <span id="year">2026</span> Reudiger Jonas</span>
+    <nav aria-label="Musik und Social Media"><a href="https://open.spotify.com/intl-de/artist/5R0znwZeUbywQrbZOLbQo7" target="_blank" rel="noopener">Spotify</a><a href="https://music.apple.com/ru/artist/reudiger-jonas/1720833956" target="_blank" rel="noopener">Apple Music</a><a href="https://soundcloud.com/user-346492315" target="_blank" rel="noopener">SoundCloud</a><a href="https://www.instagram.com/reudigerjonas/" target="_blank" rel="noopener">Instagram</a></nav>
     <button class="trip-toggle" id="tripToggle" type="button" aria-pressed="false">Hintergrund anhalten</button>
   </footer>
 </div>
