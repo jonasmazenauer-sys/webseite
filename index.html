@@ -84,6 +84,28 @@
   filter:drop-shadow(3px 0 0 #fff) drop-shadow(-3px 0 0 #fff) drop-shadow(0 3px 0 #fff) drop-shadow(0 -3px 0 #fff) drop-shadow(9px 12px 0 rgba(0,0,0,.55))}
 .wa-vinyl{right:-20px;bottom:-22px;font-size:24px;transform:rotate(-3deg)}
 @keyframes spinv{to{transform:rotate(360deg)}}
+
+/* ---------- Musik-Player ---------- */
+body{padding-bottom:96px}
+#player{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:40;width:min(680px,calc(100% - 24px));display:grid;grid-template-columns:auto auto auto minmax(0,1fr) auto;gap:10px;align-items:center;
+  background:var(--paper);border:3px solid var(--ink);box-shadow:8px 8px 0 var(--ink);padding:10px 14px}
+#player button{font:700 18px/1 var(--text);width:42px;height:42px;border:3px solid var(--ink);background:var(--paper-lite);cursor:pointer;color:var(--ink);padding:0}
+#player .pl-play{background:var(--pink);width:52px;height:52px;font-size:20px}
+.pl-mid{min-width:0}
+.pl-title{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-weight:700;font-size:15px;margin-bottom:6px}
+.pl-right{display:flex;align-items:center;gap:8px}
+.pl-prog{height:12px;border:2px solid var(--ink);background:var(--paper-lite);cursor:pointer}
+.pl-fill{height:100%;width:0;background:var(--pink)}
+.pl-time{font:700 13px/1 ui-monospace,Menlo,Consolas,monospace;white-space:nowrap}
+.pl-eq{display:flex;gap:3px;align-items:flex-end;height:22px;margin-right:2px}
+.pl-eq i{width:4px;height:4px;background:var(--ink)}
+#player.playing .pl-eq i{animation:pleq .6s ease-in-out infinite alternate}
+#player.playing .pl-eq i:nth-child(2){animation-delay:-.2s}#player.playing .pl-eq i:nth-child(3){animation-delay:-.4s}#player.playing .pl-eq i:nth-child(4){animation-delay:-.1s}
+@keyframes pleq{from{height:4px}to{height:22px}}
+.pl-hint{position:absolute;left:14px;top:-34px;background:var(--yellow);border:3px solid var(--ink);padding:3px 10px;font:700 13px/1.3 var(--text);transform:rotate(-2deg);white-space:nowrap}
+#player.playing .pl-hint,#player.touched .pl-hint{display:none}
+@media (max-width:560px){#player{grid-template-columns:auto auto minmax(0,1fr);gap:8px;padding:8px 10px;bottom:10px;box-shadow:5px 5px 0 var(--ink)}#player .pl-prev,.pl-right{display:none}}
+@media (prefers-reduced-motion:reduce){#player .pl-eq i{animation:none!important}}
 @media (max-width:1000px){
   .wall{display:flex;flex-direction:column;align-items:center;gap:46px;min-height:0;margin-top:40px}
   .ev{width:min(100%,480px)}
@@ -216,7 +238,16 @@
   </footer>
 </div>
 
+<div id="player" role="region" aria-label="Musik-Player">
+  <span class="pl-hint" aria-hidden="true">🔊 Klick irgendwo = Musik</span>
+  <button class="pl-prev" type="button" aria-label="Vorheriger Song">⏮</button>
+  <button class="pl-play" type="button" aria-label="Abspielen">▶</button>
+  <button class="pl-next" type="button" aria-label="Nächster Song">⏭</button>
+  <div class="pl-mid"><div class="pl-title"><span></span></div><div class="pl-prog" role="slider" tabindex="0" aria-label="Position im Song" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="pl-fill"></div></div></div>
+  <div class="pl-right"><span class="pl-eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="pl-time">0:00 / 0:00</span></div>
+</div>
 <script src="/assets/site.js"></script>
+<script src="/assets/player.js"></script>
 <script>
 /* Trippy-Hintergrund anhalten / weiterlaufen lassen */
 const tt=document.getElementById('tripToggle');
