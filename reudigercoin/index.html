@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ReudigerCoin ($REUD) – Satire von Reudiger Jonas</title>
+<meta name="description" content="Satire: ReudigerCoin, die Kryptowährung von Reudiger Jonas, kommt 2028. Oder nie. Es gibt nichts zu kaufen.">
+<meta property="og:title" content="ReudigerCoin ($REUD) – kommt 2028 🚀 (Satire)">
+<meta property="og:description" content="Satire von Reudiger Jonas. ReudigerCoin existiert nicht.">
+<meta property="og:url" content="https://reudigerjonas.ch/reudigercoin/">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23f5c518'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='900' font-size='28' text-anchor='middle' fill='%237a5200'%3ER%3C/text%3E%3C/svg%3E">
+<style>
+:root{--bg:#07041a;--bg2:#120a35;--neon:#39ff88;--violet:#a64dff;--gold:#f5c518;--hot:#ff2fd6;--txt:#f2eeff;--dim:#a99fd0;--red:#ff4d6d}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(1200px 700px at 80% -10%,#3b0f7a 0,transparent 60%),radial-gradient(900px 600px at -10% 30%,#0b4f3a 0,transparent 55%),var(--bg);color:var(--txt);font:500 17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+a{color:var(--neon)}
+:focus-visible{outline:3px solid var(--neon);outline-offset:3px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+/* Satire-Band – bleibt immer sichtbar */
+.satire{position:sticky;top:0;z-index:30;background:repeating-linear-gradient(-45deg,#ffe14d 0 22px,#111 22px 44px);padding:6px 0;text-align:center}
+.satire span{background:#ffe14d;color:#000;font-weight:800;font-size:14px;padding:3px 10px;display:inline-block}
+.ticker{overflow:hidden;white-space:nowrap;border-bottom:1px solid #ffffff1a;background:#ffffff08;font:700 14px/1 ui-monospace,Menlo,Consolas,monospace}
+.ticker div{display:inline-block;padding:10px 0;animation:tick 30s linear infinite}
+.ticker b{margin:0 26px}.up{color:var(--neon)}.down{color:var(--red)}
+@keyframes tick{to{transform:translateX(-50%)}}
+.top{display:flex;justify-content:space-between;align-items:center;padding:20px 0;gap:14px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:22px;text-decoration:none;color:var(--txt)}
+.logo i{width:34px;height:34px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff6b0,var(--gold) 45%,#a87a00);display:grid;place-items:center;font-style:normal;color:#5a3c00;font-weight:900;box-shadow:0 0 18px #f5c51888}
+.top nav{display:flex;gap:20px;font-weight:700;font-size:15px}
+.top nav a{color:var(--dim);text-decoration:none}.top nav a:hover{color:var(--txt)}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding:40px 0 60px}
+.badge{display:inline-flex;gap:8px;align-items:center;background:#ff2fd622;border:1px solid var(--hot);color:#ffc2f3;padding:6px 12px;border-radius:999px;font-weight:800;font-size:13px;animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 22px #ff2fd6aa}}
+h1{font-size:clamp(46px,7vw,92px);line-height:.95;margin:18px 0 14px;font-weight:900;letter-spacing:-.02em;background:linear-gradient(90deg,var(--neon),#7dffcf 30%,var(--violet) 70%,var(--hot));-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 24px #a64dff55)}
+.ticker-sym{font:800 22px/1 ui-monospace,Menlo,Consolas,monospace;color:var(--gold)}
+.sub{font-size:20px;color:var(--dim);max-width:34ch;margin:14px 0 22px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.chips span{background:#ffffff10;border:1px solid #ffffff22;border-radius:8px;padding:6px 10px;font-size:14px;font-weight:700}
+.cta{display:flex;flex-wrap:wrap;gap:14px}
+.buy{font:900 20px/1 system-ui,sans-serif;padding:18px 28px;border:0;border-radius:14px;cursor:pointer;color:#03140a;background:linear-gradient(90deg,var(--neon),#b6ff3a);box-shadow:0 0 30px #39ff8888,0 6px 0 #1a9b52;text-transform:uppercase;letter-spacing:.02em}
+.buy:hover{transform:translateY(-2px) scale(1.02)}
+.ghost{font:800 17px/1 system-ui,sans-serif;padding:18px 22px;border-radius:14px;cursor:pointer;color:var(--txt);background:#ffffff10;border:1px solid #ffffff33}
+.fine{font-size:12px;color:var(--dim);margin-top:12px}
+/* Münze */
+.coinbox{display:grid;place-items:center;perspective:900px;position:relative}
+.coinbox::before{content:"";position:absolute;width:80%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#f5c51855,transparent 65%);filter:blur(10px)}
+.coin{width:min(330px,70vw);aspect-ratio:1;border-radius:50%;position:relative;transform-style:preserve-3d;animation:spin 6s linear infinite}
+.coin .face{position:absolute;inset:0;border-radius:50%;display:grid;place-items:center;backface-visibility:hidden;
+  background:radial-gradient(circle at 35% 30%,#fff8c4 0,var(--gold) 38%,#c99200 70%,#7a5200 100%);box-shadow:inset 0 0 0 10px #e0aa0e,inset 0 0 0 16px #a87a00,0 0 60px #f5c51866}
+.coin .face b{font:900 clamp(70px,11vw,120px)/1 Impact,"Arial Black",sans-serif;color:#7a5200;text-shadow:2px 2px 0 #ffe98a}
+.coin .face small{position:absolute;bottom:22%;font-weight:900;color:#7a5200;letter-spacing:.2em;font-size:13px}
+.coin .back{transform:rotateY(180deg)}
+@keyframes spin{to{transform:rotateY(360deg)}}
+/* Countdown */
+.count{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:0 0 10px}
+.count div{background:#ffffff0d;border:1px solid #ffffff22;border-radius:14px;padding:16px 8px;text-align:center}
+.count b{display:block;font:900 clamp(34px,6vw,58px)/1 ui-monospace,Menlo,Consolas,monospace;color:var(--neon);text-shadow:0 0 18px #39ff8877}
+.count span{font-size:13px;color:var(--dim);font-weight:700}
+section{padding:56px 0}
+h2{font-size:clamp(32px,4.5vw,52px);margin:0 0 22px;font-weight:900;letter-spacing:-.01em}
+.glass{background:linear-gradient(160deg,#ffffff14,#ffffff05);border:1px solid #ffffff22;border-radius:20px;padding:26px;backdrop-filter:blur(6px)}
+.presale .bar{height:22px;border-radius:999px;background:#ffffff14;overflow:hidden;margin:14px 0 8px}
+.presale .bar i{display:block;height:100%;width:99.7%;background:linear-gradient(90deg,var(--violet),var(--hot),var(--neon));animation:shine 2s linear infinite;background-size:200% 100%}
+@keyframes shine{to{background-position:-200% 0}}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.stats div{padding:20px}.stats b{display:block;font-size:30px;font-weight:900;color:var(--gold)}.stats span{color:var(--dim);font-size:14px}
+.tok{display:grid;grid-template-columns:300px 1fr;gap:40px;align-items:center}
+.donut{width:300px;aspect-ratio:1;border-radius:50%;background:conic-gradient(var(--hot) 0 69%,var(--violet) 69% 89%,var(--gold) 89% 99%,var(--neon) 99% 100%);display:grid;place-items:center;box-shadow:0 0 50px #ff2fd644}
+.donut::after{content:"$REUD";width:58%;aspect-ratio:1;border-radius:50%;background:var(--bg2);display:grid;place-items:center;font:900 26px/1 ui-monospace,Menlo,monospace;color:var(--gold)}
+.legend{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.legend li{display:flex;gap:12px;align-items:center;font-size:18px}
+.legend i{width:18px;height:18px;border-radius:5px;flex:none}
+.legend b{min-width:52px;font-family:ui-monospace,Menlo,monospace}
+.road{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;counter-reset:q}
+.road li{list-style:none;position:relative}
+.road h3{margin:0 0 6px;font-size:20px}.road h3 em{font-style:normal;color:var(--neon);font-family:ui-monospace,Menlo,monospace;display:block;font-size:14px;margin-bottom:6px}
+.road p{margin:0;color:var(--dim);font-size:15px}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.quotes blockquote{margin:0}.quotes p{margin:0 0 12px;font-size:18px;font-weight:700}.quotes cite{color:var(--dim);font-style:normal;font-size:14px}
+.stars{color:var(--gold);letter-spacing:2px}
+details{border-bottom:1px solid #ffffff22;padding:16px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer}
+details p{color:var(--dim);margin:10px 0 0;max-width:70ch}
+details ul{color:var(--dim);margin:10px 0 0}
+footer{border-top:1px solid #ffffff22;padding:30px 0 60px;color:var(--dim);font-size:14px}
+footer strong{color:var(--txt)}
+/* FOMO-Meldungen */
+.fomo{position:fixed;left:18px;bottom:18px;z-index:40;background:#160c3a;border:1px solid var(--violet);border-radius:14px;padding:12px 16px;max-width:330px;font-size:14px;font-weight:700;box-shadow:0 10px 40px #000a;transform:translateY(140%);transition:transform .35s ease}
+.fomo.show{transform:none}
+/* Dialog */
+dialog{border:0;border-radius:22px;padding:0;max-width:520px;width:calc(100% - 32px);background:#14093a;color:var(--txt);box-shadow:0 0 80px #a64dff66}
+dialog::backdrop{background:#000c}
+.dlg{padding:30px}
+.dlg h3{font-size:30px;margin:0 0 12px;font-weight:900}
+.dlg p{color:var(--dim);margin:0 0 14px}
+.dlg .row{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+.dlg a.buy{text-decoration:none;font-size:17px;padding:15px 20px}
+@media (max-width:900px){.hero,.tok{grid-template-columns:1fr}.coinbox{order:-1}.stats,.road{grid-template-columns:1fr 1fr}.quotes{grid-template-columns:1fr}.donut{width:240px;margin:0 auto}}
+@media (max-width:520px){.stats,.road{grid-template-columns:1fr}.count{gap:6px}.top nav{display:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="satire"><span>SATIRE · ReudigerCoin existiert nicht · Hier kannst du nichts kaufen</span></div>
+<div class="ticker" aria-hidden="true"><div>
+  <b>$REUD <span class="up">▲ 4'200 %</span></b><b>$MAMI <span class="up">▲ 12 %</span></b><b>$KÄSE <span class="down">▼ 3 %</span></b><b>$CERVELAT <span class="up">▲ 69 %</span></b><b>$RÖSTI <span class="up">▲ 0,5 %</span></b><b>$FRANKEN <span>➝ stabil (langweilig)</span></b><b>$LAMBO <span class="down">▼ 99 %</span></b>
+  <b>$REUD <span class="up">▲ 4'200 %</span></b><b>$MAMI <span class="up">▲ 12 %</span></b><b>$KÄSE <span class="down">▼ 3 %</span></b><b>$CERVELAT <span class="up">▲ 69 %</span></b><b>$RÖSTI <span class="up">▲ 0,5 %</span></b><b>$FRANKEN <span>➝ stabil (langweilig)</span></b><b>$LAMBO <span class="down">▼ 99 %</span></b>
+</div></div>
+
+<div class="wrap">
+  <header class="top">
+    <a class="logo" href="#"><i>R</i>ReudigerCoin</a>
+    <nav aria-label="Seitennavigation"><a href="#tokenomics">Tokenomics</a><a href="#roadmap">Roadmap</a><a href="#faq">FAQ</a><a href="/projekte/">Alle Projekte</a></nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div>
+        <span class="badge">🔥 PRESALE FAST AUSVERKAUFT</span>
+        <h1>ReudigerCoin</h1>
+        <div class="ticker-sym">$REUD · Launch 2028</div>
+        <p class="sub">Die einzige Kryptowährung, die von Reudiger Jonas persönlich in einer Excel-Tabelle verwaltet wird. 🚀💎🙌</p>
+        <div class="chips"><span>✅ 100 % garantiert*</span><span>🔒 Blockchain-ähnlich</span><span>🇨🇭 Swiss Made (ungefähr)</span><span>🌕 Mond inklusive</span></div>
+        <div class="cta">
+          <button class="buy" type="button" data-buy>🚀 Jetzt kaufen</button>
+          <button class="ghost" type="button" data-paper>Whitepaper lesen</button>
+        </div>
+        <p class="fine">*Die Garantie gilt nicht.</p>
+      </div>
+      <div class="coinbox" aria-hidden="true">
+        <div class="coin"><div class="face"><b>RJ</b><small>REUDIGERCOIN</small></div><div class="face back"><b>$</b><small>IN JONAS WE TRUST</small></div></div>
+      </div>
+    </div>
+
+    <section aria-labelledby="launch-title" style="padding-top:10px">
+      <h2 id="launch-title">Launch in</h2>
+      <div class="count" id="count" role="timer" aria-live="off">
+        <div><b data-d>0</b><span>Tage</span></div><div><b data-h>0</b><span>Stunden</span></div><div><b data-m>0</b><span>Minuten</span></div><div><b data-s>0</b><span>Sekunden</span></div>
+      </div>
+      <p class="fine">Start am 1. Januar 2028 um Mitternacht. Oder später. Oder nie.</p>
+    </section>
+
+    <section class="presale" aria-labelledby="pre-title">
+      <div class="glass">
+        <h2 id="pre-title" style="margin-bottom:6px">Presale</h2>
+        <p style="color:var(--dim);margin:0">Nur noch wenige $REUD verfügbar! Dieser Balken steht seit Jahren bei 99,7 %.</p>
+        <div class="bar" role="progressbar" aria-valuenow="99.7" aria-valuemin="0" aria-valuemax="100" aria-label="Presale-Fortschritt"><i></i></div>
+        <b>99,7 % verkauft</b> <span style="color:var(--dim)">· 0,3 % für dich reserviert, aber nur heute</span>
+      </div>
+      <div class="stats" style="margin-top:14px">
+        <div class="glass"><b>1000×</b><span>garantierte Rendite*</span></div>
+        <div class="glass"><b>1</b><span>Holder (Jonas)</span></div>
+        <div class="glass"><b>21</b><span>Stück insgesamt. Wie Bitcoin, nur weniger.</span></div>
+        <div class="glass"><b>CHF 0.00</b><span>Marktkapitalisierung (noch)</span></div>
+      </div>
+    </section>
+
+    <section id="tokenomics" aria-labelledby="tok-title">
+      <h2 id="tok-title">Tokenomics</h2>
+      <div class="tok">
+        <div class="donut" role="img" aria-label="Kreisdiagramm: 69 Prozent Jonas, 20 Prozent Jonas' Zweitwallet, 10 Prozent Lambo-Fonds, 1 Prozent Community"></div>
+        <ul class="legend">
+          <li><i style="background:var(--hot)"></i><b>69 %</b>Jonas</li>
+          <li><i style="background:var(--violet)"></i><b>20 %</b>Jonas' Zweitwallet (völlig andere Person)</li>
+          <li><i style="background:var(--gold)"></i><b>10 %</b>Lambo-Fonds</li>
+          <li><i style="background:var(--neon)"></i><b>1 %</b>Community (du)</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="roadmap" aria-labelledby="road-title">
+      <h2 id="road-title">Roadmap 2028</h2>
+      <ol class="road" style="padding:0;margin:0">
+        <li class="glass"><h3><em>Q1</em>Launch</h3><p>ReudigerCoin geht live, in einer Excel-Tabelle auf Jonas' Laptop. Backup auf USB-Stick.</p></li>
+        <li class="glass"><h3><em>Q2</em>To the Moon 🌕</h3><p>Mondmission. Erster Test mit dem Velo auf den Uetliberg.</p></li>
+        <li class="glass"><h3><em>Q3</em>Lambo 🏎️</h3><p>Kauf eines Lamborghini. Realistischer: Fiat Panda, Occasion.</p></li>
+        <li class="glass"><h3><em>Q4</em>Dubai ✈️</h3><p>Jonas zieht nach Dubai. Die Website bleibt online. Vielleicht.</p></li>
+      </ol>
+    </section>
+
+    <section aria-labelledby="quote-title">
+      <h2 id="quote-title">Das sagen unsere Investoren</h2>
+      <p class="fine" style="margin:-12px 0 18px">Alle Personen und Zitate sind frei erfunden.</p>
+      <div class="quotes">
+        <blockquote class="glass"><div class="stars">★★★★★</div><p>«Ich habe nichts verstanden, aber alles investiert.»</p><cite>Ueli, 58, Wädenswil</cite></blockquote>
+        <blockquote class="glass"><div class="stars">★★★★★</div><p>«Seit ich $REUD habe, ruft mich meine Bankberaterin nicht mehr zurück.»</p><cite>Sandra, 34, Thun</cite></blockquote>
+        <blockquote class="glass"><div class="stars">★★★★☆</div><p>«Ich bin stolz auf ihn. Glaube ich.»</p><cite>Jonas' Mami</cite></blockquote>
+      </div>
+    </section>
+
+    <section id="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">FAQ</h2>
+      <details><summary>Ist das ein Scam?</summary><p>Es ist Satire. ReudigerCoin gibt es nicht, und du kannst ihn nirgends kaufen. Kein Knopf auf dieser Seite nimmt Geld oder Daten entgegen.</p></details>
+      <details><summary>Wann kann ich kaufen?</summary><p>Ab dem 1. Januar 2028: nie.</p></details>
+      <details><summary>Was passiert mit meinem Geld?</summary><p>Nichts, weil du keins schickst. Behalte es.</p></details>
+      <details><summary>Woran erkenne ich echte Krypto-Betrüger?</summary>
+        <ul><li>Sie versprechen garantierte oder riesige Renditen.</li><li>Sie machen Zeitdruck: nur heute, fast ausverkauft, Countdown.</li><li>Prominente werben angeblich dafür, oft mit gefälschten Videos.</li><li>Du sollst schnell Geld überweisen oder eine App installieren.</li></ul>
+        <p>Also genau alles, was auf dieser Seite steht. Im Zweifel: nichts überweisen und mit jemandem darüber reden.</p></details>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>Satire.</strong> ReudigerCoin ($REUD) existiert nicht und wird nicht herausgegeben. Diese Seite ist ein Witz von Reudiger Jonas, keine Anlageberatung und kein Angebot. Es werden kein Geld und keine Daten gesammelt.</p>
+    <p><a href="/">← Zurück zu Reudiger Jonas</a> · <a href="/projekte/">Anstehende Projekte</a> · <a href="/kauf-mi/">Echtes Geld lieber hier ausgeben: Kauf mi</a></p>
+  </footer>
+</div>
+
+<div class="fomo" id="fomo" role="status" aria-live="polite"></div>
+
+<dialog id="dlgBuy" aria-labelledby="buy-h">
+  <div class="dlg">
+    <h3 id="buy-h">Reingefallen 😅</h3>
+    <p>ReudigerCoin gibt es nicht. Und falls dir mal jemand eine garantierte Rendite verspricht: Das ist ein Scam.</p>
+    <p>Wenn du trotzdem unbedingt Geld loswerden willst, investier es lieber in Musik und buch mich für deinen nächsten Anlass.</p>
+    <div class="row"><a class="buy" href="/kauf-mi/">Reudiger Jonas buchen</a><button class="ghost" type="button" data-close>Schliessen</button></div>
+  </div>
+</dialog>
+<dialog id="dlgPaper" aria-labelledby="paper-h">
+  <div class="dlg">
+    <h3 id="paper-h">Whitepaper</h3>
+    <p><b style="color:var(--txt)">Seite 1 von 1</b></p>
+    <p>1. Ich will reich werden.<br>2. Du gibst mir Geld.<br>3. Siehe Punkt 1.</p>
+    <p class="fine">Peer-reviewed von Jonas' Katze.</p>
+    <div class="row"><button class="buy" type="button" data-buy>🚀 Überzeugt, jetzt kaufen</button><button class="ghost" type="button" data-close>Schliessen</button></div>
+  </div>
+</dialog>
+
+<script>
+/* Countdown bis 1.1.2028, 00:00 Schweizer Zeit */
+const target=new Date('2028-01-01T00:00:00+01:00').getTime();
+const el={d:document.querySelector('[data-d]'),h:document.querySelector('[data-h]'),m:document.querySelector('[data-m]'),s:document.querySelector('[data-s]')};
+function upd(){let t=Math.max(0,target-Date.now())/1000;const d=Math.floor(t/86400);t-=d*86400;const h=Math.floor(t/3600);t-=h*3600;const m=Math.floor(t/60),s=Math.floor(t-m*60);
+  el.d.textContent=d;el.h.textContent=String(h).padStart(2,'0');el.m.textContent=String(m).padStart(2,'0');el.s.textContent=String(s).padStart(2,'0');}
+upd();setInterval(upd,1000);
+
+/* Dialoge */
+const dB=document.getElementById('dlgBuy'),dP=document.getElementById('dlgPaper');
+function open(d){[dB,dP].forEach(x=>x.open&&x.close());if(d.showModal)d.showModal();else d.setAttribute('open','');}
+document.querySelectorAll('[data-buy]').forEach(b=>b.onclick=()=>open(dB));
+document.querySelectorAll('[data-paper]').forEach(b=>b.onclick=()=>open(dP));
+document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>b.closest('dialog').close());
+[dB,dP].forEach(d=>d.addEventListener('click',e=>{if(e.target===d)d.close();}));
+
+/* FOMO-Meldungen */
+const msgs=['🔥 Ueli aus Wädenswil hat gerade 3 $REUD reserviert','💎 Ein Wal aus Zug hat 0,5 $REUD gekauft. Der ganze Wal.','🚀 Sandra aus Thun ist gerade Millionärin geworden (gefühlt)','👀 47 Personen schauen sich diese Seite gerade an. Oder 2.','🤔 Niemand hat gerade etwas gekauft, weil es nichts zu kaufen gibt.'];
+const fomo=document.getElementById('fomo');let fi=0;
+function nextFomo(){fomo.textContent=msgs[fi++%msgs.length];fomo.classList.add('show');setTimeout(()=>fomo.classList.remove('show'),4200);}
+setTimeout(()=>{nextFomo();setInterval(nextFomo,8000);},2500);
+</script>
+</body>
+</html>

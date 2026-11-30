@@ -1,0 +1,79 @@
+/* Reudiger Jonas – gemeinsame Gestaltung (Kopierladen-Flyer, Riso-Druck) */
+:root{
+  --paper:#d4d4ce; --paper-lite:#e4e4df; --ink:#000; --pink:#ff3fa4; --yellow:#ffe14d; --blue:#1f6fd1; --ink-soft:#3d3d39;
+  --display:Impact,Haettenschweiler,"Arial Narrow Bold","Franklin Gothic Bold",sans-serif;
+  --text:"Helvetica Neue",Helvetica,Arial,system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{margin:0;overflow-x:clip;background:var(--paper);color:var(--ink);font:400 18px/1.55 var(--text);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.45;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+
+/* Kopfzeile */
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 0}
+.mark{font:400 30px/1 var(--display);text-decoration:none;text-shadow:2px 2px 0 var(--pink)}
+.top nav{display:flex;flex-wrap:wrap;gap:6px 24px;font-weight:700;font-size:16px}
+.top nav a{text-decoration:none;border-bottom:2px solid transparent}
+.top nav a:hover,.top nav a[aria-current="page"]{border-bottom-color:var(--ink)}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;gap:10px;font:700 17px/1 var(--text);padding:13px 20px;border:3px solid var(--ink);background:var(--pink);color:var(--ink);text-decoration:none;cursor:pointer;box-shadow:4px 4px 0 var(--ink)}
+.btn:hover{transform:translate(-1px,-1px);box-shadow:5px 5px 0 var(--ink)}
+.btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--ink)}
+.btn.ghost{background:transparent}
+
+/* Riesentitel mit verrutschtem Pink */
+.name{font:400 clamp(84px,15.5vw,232px)/.8 var(--display);text-transform:uppercase;margin:0;text-shadow:.045em .03em 0 var(--pink);transform:rotate(-2deg);transform-origin:left bottom}
+.name span{display:block}
+.name span:last-child{margin-left:.55em}
+
+/* Abschnitte */
+section.part{border-top:3px solid var(--ink);padding:64px 0 76px}
+.part h2{font:400 clamp(52px,7vw,96px)/.9 var(--display);margin:0 0 26px;text-transform:uppercase}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:56px;align-items:start}
+.copy p{margin:0 0 18px;max-width:46ch;color:var(--ink-soft)}
+footer.foot{border-top:3px solid var(--ink);padding:22px 0 40px;font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px 22px}
+footer.foot nav{display:flex;gap:18px;flex-wrap:wrap}
+
+/* ---------- Trippy-Modus (Startseite) ---------- */
+.trip{position:fixed;inset:0;z-index:-1;overflow:hidden;background:#000}
+.trip i{position:absolute;inset:-60%;display:block}
+.trip .t-color{background:conic-gradient(from 0deg,var(--pink),var(--yellow),var(--blue),#8a2be2,var(--pink));filter:blur(40px) saturate(1.2);animation:t-spin 60s linear infinite}
+.trip .t-ring{background:repeating-radial-gradient(circle at 50% 50%,rgba(0,0,0,.9) 0 3px,transparent 3px 15px);animation:t-drift 22s ease-in-out infinite alternate}
+.trip .t-ring.b{background:repeating-radial-gradient(circle at 50% 50%,rgba(0,0,0,.85) 0 3px,transparent 3px 16px);animation-duration:31s;animation-direction:alternate-reverse}
+@keyframes t-spin{to{transform:rotate(360deg)}}
+@keyframes t-drift{from{transform:translate(-7%,-4%) scale(1)}to{transform:translate(6%,5%) scale(1.06)}}
+body.trippy{background:transparent}
+body.trippy::before{opacity:.3}
+body.trippy.paused .trip i{animation-play-state:paused}
+/* Papier-Zettel, die auf der Wand kleben */
+.sheet{background:var(--paper);border:3px solid var(--ink);box-shadow:10px 10px 0 var(--ink);padding:34px 36px;position:relative}
+.sheet::before{content:"";position:absolute;top:-15px;left:42%;width:110px;height:30px;background:rgba(255,255,255,.6);transform:rotate(-4deg);border:1px solid rgba(0,0,0,.08)}
+body.trippy .top{padding:20px 0}
+body.trippy .top>*{background:var(--paper);border:3px solid var(--ink);padding:8px 14px;box-shadow:4px 4px 0 var(--ink)}
+body.trippy .name span{display:table;background:var(--paper);padding:.02em .1em .04em;border:3px solid var(--ink);box-shadow:8px 8px 0 var(--ink)}
+body.trippy .name span:first-child{transform:rotate(1.5deg)}
+body.trippy .name span:last-child{margin-top:.06em;transform:rotate(-1deg)}
+body.trippy section.part{border-top:0;padding:30px 0 50px}
+body.trippy footer.foot{border-top:0}
+body.trippy footer.foot>*{background:var(--paper);border:3px solid var(--ink);padding:6px 12px}
+.trip-toggle{font:700 14px/1 var(--text);background:var(--paper);border:3px solid var(--ink);padding:8px 12px;cursor:pointer;box-shadow:3px 3px 0 var(--ink)}
+
+@media (max-width:900px){
+  .cols{grid-template-columns:1fr;gap:36px}
+}
+@media (max-width:560px){
+  body{font-size:17px}
+  .wrap{padding:0 16px}
+  .top nav{gap:4px 14px;font-size:15px}
+  .sheet{padding:24px 18px;box-shadow:6px 6px 0 var(--ink)}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .btn:hover,.btn:active{transform:none}
+  .trip i{animation:none!important}
+}

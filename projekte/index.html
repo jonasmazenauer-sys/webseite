@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anstehende Projekte – Reudiger Jonas</title>
+<meta name="description" content="Was bei Reudiger Jonas als Nächstes kommt, unter anderem der ReudigerCoin (Satire).">
+<meta property="og:title" content="Anstehende Projekte – Reudiger Jonas">
+<meta property="og:url" content="https://reudigerjonas.ch/projekte/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+.head{padding:10px 0 40px}
+.name{font-size:clamp(64px,11vw,170px)}
+.name span:last-child{margin-left:.4em}
+.intro{max-width:44ch;font-size:20px;color:var(--ink-soft);margin:46px 0 0}
+/* Pinnwand */
+.board{position:relative;border:14px solid #6b4a2b;box-shadow:inset 0 0 0 3px #3e2a17,12px 12px 0 var(--ink);padding:50px 40px 130px;margin-bottom:60px;
+  background:#b88a57 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='c'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.55' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .2 0 0 0 0 .08 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23c)'/%3E%3C/svg%3E")}
+.pins{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:56px 40px;position:relative;z-index:2}
+.sticky{z-index:2}
+.note{position:relative;background:var(--paper-lite);padding:26px 22px 22px;box-shadow:4px 6px 10px rgba(0,0,0,.45)}
+.note h2{font:400 34px/1 var(--display);margin:0 0 10px;text-transform:uppercase}
+.note p{margin:0 0 12px;font-size:16px;color:var(--ink-soft)}
+.note .when{display:inline-block;font-weight:700;font-size:14px;background:var(--ink);color:var(--paper-lite);padding:3px 8px;margin-bottom:12px}
+.pin{position:absolute;top:-10px;left:50%;width:22px;height:22px;margin-left:-11px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ff9a9a,#e01010 55%,#7a0000);box-shadow:2px 4px 4px rgba(0,0,0,.5);z-index:4}
+.n1{transform:rotate(-3deg)}.n2{transform:rotate(2.5deg);margin-top:40px}.n3{transform:rotate(-1.5deg)}
+.polaroid{background:#fff;padding:12px 12px 4px;margin:0 0 14px;box-shadow:0 1px 3px rgba(0,0,0,.3)}
+.polaroid .coin{aspect-ratio:4/3;background:radial-gradient(circle at 50% 50%,#2a1260,#07041a 70%);display:grid;place-items:center}
+.polaroid .coin i{width:46%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff8c4,#f5c518 40%,#a87a00);box-shadow:inset 0 0 0 6px #e0aa0e,0 0 30px #f5c51888;display:grid;place-items:center;font:900 40px/1 Impact,"Arial Black",sans-serif;color:#7a5200;font-style:normal}
+.polaroid figcaption{font:700 17px/1.4 "Comic Sans MS","Chalkboard SE",cursive;text-align:center;padding:6px 0}
+.redact{background:var(--ink);color:transparent;user-select:none;border-radius:1px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.stamp{position:absolute;right:10px;bottom:16px;transform:rotate(-14deg);border:4px solid #d10000;color:#d10000;font:400 26px/1 var(--display);padding:4px 10px;opacity:.85}
+.sticky{position:absolute;z-index:3;background:#fff27a;padding:14px 16px;font:700 20px/1.2 "Comic Sans MS","Chalkboard SE",cursive;box-shadow:3px 5px 8px rgba(0,0,0,.4)}
+.s1{left:34%;bottom:26px;transform:rotate(4deg)}
+.s2{right:4%;bottom:26px;transform:rotate(-6deg);background:#ffb3d9}
+.s3{left:3%;bottom:30px;transform:rotate(-5deg);background:#bdf0ff}
+.sticky .pin{top:-8px}
+.board .alien{position:absolute;width:110px;right:-30px;top:-60px;transform:rotate(14deg);z-index:5;filter:drop-shadow(3px 0 0 #fff) drop-shadow(-3px 0 0 #fff) drop-shadow(0 3px 0 #fff) drop-shadow(0 -3px 0 #fff) drop-shadow(6px 8px 0 rgba(0,0,0,.5))}
+svg.strings{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+@media (max-width:900px){.pins{grid-template-columns:1fr 1fr}.n2{margin-top:0}}
+@media (max-width:600px){.board{padding:40px 18px 150px;border-width:10px}.pins{grid-template-columns:1fr;gap:46px}.s1{left:8%}.s2{right:6%}.s3{display:none}.board .alien{right:-10px;width:80px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="mark" href="/" aria-label="Reudiger Jonas – Startseite">RJ</a>
+    <nav aria-label="Hauptnavigation">
+      <a href="/#musik">Musik</a>
+      <a href="/beatmaker3000/">Beatmaker 3000</a>
+      <a href="/kauf-mi/">Kauf mi</a>
+      <a href="/projekte/" aria-current="page">Projekte</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="head">
+      <h1 class="name"><span>Anstehende</span><span>Projekte</span></h1>
+      <p class="intro">Was als Nächstes kommt. Alles hängt zusammen, die roten Fäden beweisen es.</p>
+    </div>
+
+    <div class="board" id="board">
+      <img class="alien" src="/img/vt/alien.svg" alt="">
+      <svg class="strings" id="strings" aria-hidden="true"></svg>
+      <div class="pins">
+        <article class="note n1" data-pin="coin">
+          <span class="pin"></span>
+          <figure class="polaroid"><div class="coin"><i>RJ</i></div><figcaption>$REUD, Launch 2028</figcaption></figure>
+          <span class="when">2028</span>
+          <h2>ReudigerCoin</h2>
+          <p>Meine eigene Kryptowährung. Garantiert seriös. Fast.</p>
+          <a class="btn" href="/reudigercoin/">Zur Ankündigung</a>
+        </article>
+
+        <article class="note n2" data-pin="secret">
+          <span class="pin"></span>
+          <span class="when">Datum: geheim</span>
+          <h2>Geheimprojekt</h2>
+          <p>Es geht um <span class="redact" role="img" aria-label="zensiert">xxxxxxxxxxxxxxxxxxx</span> und <span class="redact" role="img" aria-label="zensiert">xxxxxxxxxxxx</span>. Mehr darf ich noch nicht sagen.</p>
+          <p><span class="redact" role="img" aria-label="zensiert">xxxxxxxxxxxxxxxxxxxxxxxxxxxxx</span></p>
+          <span class="stamp" aria-hidden="true">Zensiert</span>
+        </article>
+
+        <article class="note n3" data-pin="you">
+          <span class="pin"></span>
+          <span class="when">Jederzeit</span>
+          <h2>Dein Projekt?</h2>
+          <p>Du hast eine Idee, einen Anlass oder einen Track, bei dem ich mitmachen soll? Dann gehört er an diese Wand.</p>
+          <a class="btn ghost" href="/kauf-mi/">Anfrage senden</a>
+        </article>
+      </div>
+      <div class="sticky s3" data-pin="s3" aria-hidden="true"><span class="pin"></span>2028!!</div>
+      <div class="sticky s1" data-pin="s1" aria-hidden="true"><span class="pin"></span>Zufall???</div>
+      <div class="sticky s2" data-pin="s2" aria-hidden="true"><span class="pin"></span>Alles hängt<br>zusammen</div>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <span>© <span id="year">2026</span> Reudiger Jonas</span>
+    <nav><a href="/">Startseite</a><a href="https://www.instagram.com/reudigerjonas/" target="_blank" rel="noopener">Instagram</a></nav>
+  </footer>
+</div>
+<script src="/assets/site.js"></script>
+<script>
+/* Rote Fäden zwischen den Pins */
+const LINKS=[['coin','secret'],['secret','you'],['coin','s3'],['coin','s1'],['secret','s1'],['you','s2'],['s1','s2']];
+const board=document.getElementById('board'),svg=document.getElementById('strings');
+function draw(){const b=board.getBoundingClientRect();const pos={};
+  board.querySelectorAll('[data-pin]').forEach(el=>{const p=el.querySelector('.pin');if(!p||!el.offsetParent)return;const r=p.getBoundingClientRect();pos[el.dataset.pin]=[r.left+r.width/2-b.left,r.top+r.height/2-b.top];});
+  svg.setAttribute('viewBox',`0 0 ${b.width} ${b.height}`);
+  svg.innerHTML=LINKS.filter(([a,c])=>pos[a]&&pos[c]).map(([a,c])=>{const[x1,y1]=pos[a],[x2,y2]=pos[c];const mx=(x1+x2)/2,my=(y1+y2)/2+Math.min(60,Math.hypot(x2-x1,y2-y1)*.12);
+    return `<path d="M${x1} ${y1} Q${mx} ${my} ${x2} ${y2}" fill="none" stroke="#c40000" stroke-width="2.5" stroke-linecap="round" opacity=".9"/>`;}).join('');}
+window.addEventListener('load',draw);window.addEventListener('resize',draw);draw();
+</script>
+</body>
+</html>
