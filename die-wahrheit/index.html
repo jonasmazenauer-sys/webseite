@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Die Wahrheit – Reudiger Jonas</title>
+<meta name="description" content="Die Wahrheit über Bigfoot, Tauben und den ReudigerCoin. Satire von Reudiger Jonas.">
+<meta property="og:title" content="Die Wahrheit – Reudiger Jonas">
+<meta property="og:description" content="Was sie dir nicht erzählen wollen. Satire von Reudiger Jonas.">
+<meta property="og:image" content="https://reudigerjonas.ch/img/beweise/bigfoot.jpg">
+<meta property="og:url" content="https://reudigerjonas.ch/die-wahrheit/">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ff3fa4">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+.hero{padding:26px 0 40px;position:relative}
+.name{font-size:clamp(50px,14vw,232px)}
+/* ---------- Beweiswand ---------- */
+.wall{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-auto-rows:56px;position:relative;margin:56px 0 0;min-height:1010px}
+.ev{margin:0;position:relative;align-self:start;box-shadow:8px 10px 0 rgba(0,0,0,.55)}
+.ev img{display:block;width:100%;height:auto}
+.polaroid{background:#f7f7f2;padding:12px 12px 8px;border:1px solid #bbb}
+.polaroid figcaption{font:700 19px/1.3 "Comic Sans MS","Chalkboard SE","Comic Neue",cursive;text-align:center;padding:8px 0 2px}
+.photo{border:8px solid #fff;background:#fff}
+.tape::before{content:"";position:absolute;top:-16px;left:40%;width:120px;height:32px;background:rgba(255,255,240,.6);transform:rotate(-5deg);border:1px solid rgba(0,0,0,.08);z-index:2}
+.e-bigfoot{grid-column:1/6;grid-row:1;transform:rotate(-4deg);z-index:2}
+.e-ufo{grid-column:8/13;grid-row:1;transform:rotate(5deg);z-index:2}
+.e-news{grid-column:5/9;grid-row:3;transform:rotate(2deg);z-index:4}
+.e-dossier{grid-column:9/13;grid-row:8;transform:rotate(-3deg);z-index:3}
+.e-pyr{grid-column:1/5;grid-row:10;transform:rotate(3deg);z-index:2}
+.e-cam{grid-column:5/10;grid-row:12;transform:rotate(-2deg);z-index:3}
+.e-jfk{grid-column:1/8;grid-row:8;transform:rotate(-4deg);z-index:6;align-self:center}
+/* WordArt in drei billigen Varianten */
+.wa{position:absolute;font:900 30px/1 "Comic Sans MS","Comic Sans","Chalkboard SE","Comic Neue",cursive;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:1.5px #000;white-space:nowrap;pointer-events:none;z-index:5;
+  background-image:linear-gradient(180deg,#fff200,#ff7a00 45%,#ff1d8e 75%,#7a00ff);filter:drop-shadow(4px 4px 0 #000) drop-shadow(0 0 8px #fff)}
+.wa.chrome{background-image:linear-gradient(180deg,#fff 0,#c9ced8 40%,#5b6170 52%,#e9edf5 70%,#8b93a5 100%);filter:drop-shadow(3px 3px 0 #1a1aff) drop-shadow(0 0 6px #fff)}
+.wa.fire{background-image:linear-gradient(0deg,#b00000,#ff3d00 35%,#ffb300 70%,#fff59d);filter:drop-shadow(3px 4px 0 #000) drop-shadow(0 0 10px #ff6a00)}
+.w-bigfoot{left:-10px;bottom:62px;font-size:38px;transform:rotate(-7deg)}
+.w-birds{right:-14px;bottom:-22px;font-size:34px;transform:rotate(4deg)}
+.w-zufall{left:-6px;bottom:-26px;font-size:28px;transform:rotate(-6deg)}
+.w-mond{right:-10px;top:-34px;font-size:26px;transform:rotate(5deg)}
+.ring{position:absolute;pointer-events:none;z-index:4;overflow:visible}
+.r-bigfoot{left:50%;top:10%;width:34%;height:72%}
+.r-ufo{left:24%;top:12%;width:52%;height:40%}
+.arrow-note{position:absolute;right:-8px;top:46%;font:900 34px/1 "Comic Sans MS","Chalkboard SE",cursive;color:#e00000;transform:rotate(12deg);z-index:5;text-shadow:2px 2px 0 #fff}
+/* Zeitungsausschnitt */
+.news{background:#ece6d2;padding:16px 18px 20px;color:#1b1b1b;font-family:Georgia,"Times New Roman",serif;
+  clip-path:polygon(0 2%,6% 0,14% 1.5%,25% 0,37% 2%,50% .5%,63% 2%,75% 0,88% 1.5%,100% 0,99% 25%,100% 50%,98.5% 75%,100% 100%,85% 98.5%,70% 100%,55% 98%,40% 100%,25% 98.5%,10% 100%,0 98%,1.5% 70%,0 45%,1% 20%)}
+.news .mast{display:flex;justify-content:space-between;border-bottom:3px double #1b1b1b;padding-bottom:6px;margin-bottom:10px;font-size:12px}
+.news .mast b{font:900 21px/1 "Old English Text MT","UnifrakturMaguntia",Georgia,serif;letter-spacing:.01em}
+.news h3{font:900 27px/1.05 Georgia,"Times New Roman",serif;margin:0 0 8px}
+.news .lead{font-weight:700;font-size:14px;line-height:1.4;margin:0 0 10px}
+.news img{filter:grayscale(1) contrast(1.5) brightness(1.1);margin:0 0 4px}
+.news .cap{font-size:11px;font-style:italic;margin:0 0 8px}
+.news .body{columns:2;column-gap:14px;font-size:12.5px;line-height:1.45;margin:0;text-align:justify;hyphens:auto}
+/* Geheimakte */
+.dossier{background:#f2ead3;padding:24px 22px 26px;font:15px/1.6 "Courier New",Courier,monospace;color:#1f1f1f;position:relative;
+  background-image:radial-gradient(circle at 78% 82%,transparent 40px,rgba(120,72,20,.28) 42px,rgba(120,72,20,.12) 47px,transparent 50px)}
+.dossier .clip{position:absolute;top:-14px;left:26px;width:24px;height:64px;border:4px solid #8d939c;border-radius:12px;z-index:2}
+.dossier h3{font:700 15px/1.3 "Courier New",monospace;margin:0 0 2px;letter-spacing:.06em}
+.dossier .ts{display:inline-block;border:3px solid #c00;color:#c00;font:700 22px/1 "Courier New",monospace;padding:4px 8px;margin:6px 0 12px;letter-spacing:.12em}
+.dossier dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:2px 10px}
+.dossier dt{font-weight:700}.dossier dd{margin:0}
+.redact{background:#111;color:transparent;user-select:none}
+.dossier .stamp{position:absolute;right:14px;bottom:22px;transform:rotate(-16deg);border:4px double #c00;color:#c00;font:900 30px/1 Impact,"Arial Black",sans-serif;padding:4px 12px;opacity:.75;letter-spacing:.08em}
+/* Autoaufkleber */
+.bumper{background:#fff;border:4px solid #000;padding:14px 26px;box-shadow:8px 10px 0 rgba(0,0,0,.55);display:flex;gap:16px;align-items:center;justify-content:center}
+.bumper b{white-space:nowrap;font:900 clamp(20px,2.7vw,40px)/1 Impact,"Arial Black",sans-serif;color:#0a2a8f;text-transform:uppercase;letter-spacing:.01em}
+.bumper b span{color:#c8102e}
+.bumper i{font-style:normal;font-size:34px}
+/* Starburst */
+.burst{position:absolute;right:2%;bottom:-36px;width:190px;aspect-ratio:1;background:#ffe600;display:grid;place-items:center;text-align:center;z-index:7;transform:rotate(-12deg);
+  clip-path:polygon(50% 0,59% 13%,74% 4%,76% 20%,93% 18%,86% 33%,100% 42%,87% 52%,97% 66%,81% 69%,82% 86%,66% 80%,58% 96%,48% 84%,35% 97%,31% 81%,14% 86%,18% 69%,2% 63%,14% 51%,0 40%,15% 33%,8% 17%,25% 20%,27% 4%,41% 13%)}
+.burst span{font:900 30px/.95 Impact,"Arial Black",sans-serif;color:#e00000;text-transform:uppercase}
+/* Musik / Kontakt */
+.handle{display:inline-block;font:400 clamp(44px,8.5vw,120px)/.95 var(--display);text-decoration:none;text-shadow:.04em .03em 0 var(--pink);word-break:break-word}
+.handle:hover{text-decoration:underline;text-decoration-thickness:4px;text-underline-offset:8px}
+.contact-list{display:flex;flex-wrap:wrap;gap:16px;margin-top:30px}
+#musik .sheet{position:relative}
+.streams{display:flex;flex-wrap:wrap;gap:14px;margin-top:6px}
+.streams .btn{justify-content:center}
+@media (max-width:560px){.streams .btn{flex:1 1 100%}}
+.c-vinyl{position:absolute;width:150px;right:-60px;top:-140px;animation:spinv 6s linear infinite;pointer-events:none;
+  filter:drop-shadow(3px 0 0 #fff) drop-shadow(-3px 0 0 #fff) drop-shadow(0 3px 0 #fff) drop-shadow(0 -3px 0 #fff) drop-shadow(9px 12px 0 rgba(0,0,0,.55))}
+.wa-vinyl{right:-20px;bottom:-22px;font-size:24px;transform:rotate(-3deg)}
+@keyframes spinv{to{transform:rotate(360deg)}}
+
+/* ---------- Musik-Player ---------- */
+
+#player{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:40;width:min(680px,calc(100% - 24px));display:grid;grid-template-columns:auto auto auto minmax(0,1fr) auto;gap:10px;align-items:center;
+  background:var(--paper);border:3px solid var(--ink);box-shadow:8px 8px 0 var(--ink);padding:10px 14px}
+#player button{font:700 18px/1 var(--text);width:42px;height:42px;border:3px solid var(--ink);background:var(--paper-lite);cursor:pointer;color:var(--ink);padding:0}
+#player .pl-play{background:var(--pink);width:52px;height:52px;font-size:20px}
+.pl-mid{min-width:0}
+.pl-title{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-weight:700;font-size:15px;margin-bottom:6px}
+.pl-right{display:flex;align-items:center;gap:8px}
+.pl-prog{height:12px;border:2px solid var(--ink);background:var(--paper-lite);cursor:pointer}
+.pl-fill{height:100%;width:0;background:var(--pink)}
+.pl-time{font:700 13px/1 ui-monospace,Menlo,Consolas,monospace;white-space:nowrap}
+.pl-eq{display:flex;gap:3px;align-items:flex-end;height:22px;margin-right:2px}
+.pl-eq i{width:4px;height:4px;background:var(--ink)}
+#player.playing .pl-eq i{animation:pleq .6s ease-in-out infinite alternate}
+#player.playing .pl-eq i:nth-child(2){animation-delay:-.2s}#player.playing .pl-eq i:nth-child(3){animation-delay:-.4s}#player.playing .pl-eq i:nth-child(4){animation-delay:-.1s}
+@keyframes pleq{from{height:4px}to{height:22px}}
+.pl-hint{position:absolute;left:14px;top:-34px;background:var(--yellow);border:3px solid var(--ink);padding:3px 10px;font:700 13px/1.3 var(--text);transform:rotate(-2deg);white-space:nowrap}
+#player.playing .pl-hint,#player.touched .pl-hint{display:none}
+@media (max-width:560px){#player{grid-template-columns:auto auto minmax(0,1fr);gap:8px;padding:8px 10px;bottom:10px;box-shadow:5px 5px 0 var(--ink)}#player .pl-prev,.pl-right{display:none}}
+@media (prefers-reduced-motion:reduce){#player .pl-eq i{animation:none!important}}
+@media (max-width:1000px){
+  .wall{display:flex;flex-direction:column;align-items:center;gap:46px;min-height:0;margin-top:40px}
+  .ev{width:min(100%,480px)}
+  .e-news{width:min(100%,400px)}
+  .e-dossier{width:min(100%,400px)}
+  .burst{position:relative;right:auto;bottom:auto;width:150px;margin-top:-20px}
+  .burst span{font-size:24px}
+}
+@media (max-width:560px){
+  .top nav a.hide-s{display:none}
+  .wa{font-size:24px}
+  .w-bigfoot{font-size:26px;bottom:56px}.w-birds{font-size:24px}.w-zufall{font-size:20px}.w-mond{font-size:16px}
+  .c-vinyl{width:120px;right:-14px;top:-50px}.wa-vinyl{display:none}
+  .news .body{columns:1}
+  .bumper{padding:12px 14px;gap:8px}.bumper i{font-size:24px}
+}
+@media (prefers-reduced-motion:reduce){.c-vinyl{animation:none}}
+
+.intro-sheet{display:inline-block;margin-top:46px;transform:rotate(-1.5deg);padding:16px 22px}
+.intro-sheet p{margin:0;font-size:21px;font-weight:700}
+.w-vinyl{position:absolute;width:150px;left:6%;bottom:-150px;animation:spinv 6s linear infinite;z-index:6;
+  filter:drop-shadow(3px 0 0 #fff) drop-shadow(-3px 0 0 #fff) drop-shadow(0 3px 0 #fff) drop-shadow(0 -3px 0 #fff) drop-shadow(9px 12px 0 rgba(0,0,0,.55))}
+.wa-vinyl2{left:20%;bottom:-110px;font-size:26px;transform:rotate(-4deg)}
+.hero{padding-bottom:200px}
+@media (max-width:1000px){.w-vinyl{position:relative;left:auto;bottom:auto;width:140px}.wa-vinyl2{position:relative;left:auto;bottom:auto;font-size:18px;white-space:normal;text-align:center}.hero{padding-bottom:60px}}
+@media (prefers-reduced-motion:reduce){.w-vinyl{animation:none}}
+</style>
+</head>
+<body class="trippy">
+<div class="trip" aria-hidden="true"><i class="t-color"></i><i class="t-ring"></i><i class="t-ring b"></i></div>
+<div class="wrap">
+  <header class="top">
+    <a class="mark" href="/" aria-label="Reudiger Jonas – Startseite">RJ</a>
+    <nav aria-label="Hauptnavigation">
+      <a href="/#musik" class="hide-s">Musik</a>
+      <a href="/beatmaker3000/">Beatmaker 3000</a>
+      <a href="/kauf-mi/">Kauf mi</a>
+      <a href="/projekte/">Projekte</a>
+      <a href="/die-wahrheit/" aria-current="page">Die Wahrheit</a>
+      <a href="/#kontakt" class="hide-s">Kontakt</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <h1 class="name"><span>Die</span><span>Wahrheit</span></h1>
+      <div class="sheet intro-sheet"><p>Was sie dir nicht erzählen wollen. Alle Beweise an einem Ort.</p></div>
+
+      <div class="wall" aria-label="Beweiswand mit Verschwörungs-Fotos und gefälschten Dokumenten (Satire)">
+        <figure class="ev polaroid e-bigfoot">
+          <img src="/img/beweise/bigfoot.jpg" width="900" height="640" alt="Unscharfes Foto: eine grosse, haarige Gestalt läuft durch einen nebligen Wald">
+          <figcaption>Bigfoot, Wädenswil, 3. Nov.</figcaption>
+          <svg class="ring r-bigfoot" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M50 4 C82 2 98 30 96 55 C94 84 70 98 46 96 C18 94 3 72 5 46 C7 20 30 3 58 6" fill="none" stroke="#e00000" stroke-width="3.5" vector-effect="non-scaling-stroke" stroke-linecap="round"/></svg>
+          <span class="wa fire w-bigfoot" aria-hidden="true">BIGFOOT IST ECHT!!</span>
+        </figure>
+
+        <figure class="ev photo tape e-ufo">
+          <img src="/img/beweise/ufo.jpg" width="900" height="640" alt="Körniges Abendfoto: ein leuchtendes UFO über Hügeln und Strommasten, Datumsstempel 29 11 26">
+          <svg class="ring r-ufo" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M48 6 C80 4 97 28 95 52 C93 80 66 96 44 94 C16 92 3 70 6 44 C9 20 28 5 60 8" fill="none" stroke="#e00000" stroke-width="3.5" vector-effect="non-scaling-stroke" stroke-linecap="round"/></svg>
+          <span class="arrow-note" aria-hidden="true">← ?!</span>
+          <span class="wa chrome w-mond" aria-hidden="true">Die Mondlandung war ein Musikvideo</span>
+        </figure>
+
+        <article class="ev news e-news" aria-label="Gefälschter Zeitungsausschnitt">
+          <div class="mast"><b>Der Reudige Beobachter</b><span>Nr. 2028 · Fr. 3.–</span></div>
+          <h3>Bigfoot an Konzert von Reudiger Jonas gesichtet</h3>
+          <p class="lead">Augenzeugen berichten von einer grossen, haarigen Gestalt in der ersten Reihe. Sie soll bei jedem 808-Bass mitgenickt haben.</p>
+          <img src="/img/beweise/bigfoot.jpg" width="900" height="640" alt="">
+          <p class="cap">Das einzige Foto des Abends. Die Kamera war leider nass.</p>
+          <p class="body">«Er hat besser getanzt als alle anderen», sagt ein Konzertbesucher, der anonym bleiben möchte. Nach dem letzten Song sei die Gestalt im Wald verschwunden, ohne am Merch-Stand etwas zu kaufen. Die Behörden schweigen. Die Tauben auch. Reudiger Jonas selbst wollte sich nicht äussern und verwies auf seine Kryptowährung, die 2028 erscheinen soll.</p>
+        </article>
+
+        <div class="ev bumper e-jfk" role="img" aria-label="Autoaufkleber: JFK didn't kill himself!">
+          <i aria-hidden="true">🇺🇸</i><b>JFK didn't <span>kill himself!</span></b><i aria-hidden="true">🦅</i>
+        </div>
+
+        <article class="ev dossier e-dossier" aria-label="Gefälschte Geheimakte (Satire)">
+          <span class="clip" aria-hidden="true"></span>
+          <h3>AMT FÜR SACHEN, DIE ES NICHT GIBT</h3>
+          <div>Akte RJ-2028 · Kopie 3 von 1</div>
+          <div class="ts">STRENG GEHEIM</div>
+          <dl>
+            <dt>Objekt:</dt><dd>Reudiger Jonas</dd>
+            <dt>Tarnung:</dt><dd>Musiker</dd>
+            <dt>Kontakte:</dt><dd>Bigfoot (bestätigt), Tauben (alle)</dd>
+            <dt>Besitzt:</dt><dd>eigene Kryptowährung (ab 2028)</dd>
+            <dt>Wohnort:</dt><dd><span class="redact" role="img" aria-label="zensiert">xxxxxxxxxxxxx</span></dd>
+            <dt>Empfehlung:</dt><dd><span class="redact" role="img" aria-label="zensiert">xxxxxxxxxxxxxxxxxxx</span></dd>
+          </dl>
+          <span class="stamp" aria-hidden="true">GEHEIM</span>
+        </article>
+
+        <figure class="ev photo tape e-pyr">
+          <img src="/img/beweise/pyramide.jpg" width="900" height="640" alt="Foto einer Pyramide in der Wüste, an deren Spitze ein schlecht hineinkopiertes leuchtendes Auge schwebt">
+          <span class="wa w-zufall" aria-hidden="true">ZUFALL?? ICH GLAUBE NICHT!</span>
+        </figure>
+
+        <figure class="ev photo e-cam">
+          <img src="/img/beweise/taube-cam04.jpg" width="900" height="640" alt="Schwarzweisses Überwachungskamera-Bild: eine Taube mit Antenne und rot leuchtendem Kamera-Auge auf einem Dach, CAM 04, 03:14 Uhr">
+          <span class="wa chrome w-birds" aria-hidden="true">BIRDS AREN'T REAL</span>
+        </figure>
+
+        <div class="burst" aria-hidden="true"><span>Wach<br>auf!!</span></div>
+        <img class="stk w-vinyl" src="/img/vt/erde-schallplatte.svg" alt="" aria-hidden="true">
+        <span class="wa wa-vinyl2" aria-hidden="true">DIE ERDE IST EINE SCHALLPLATTE</span>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="foot">
+    <span>© <span id="year">2026</span> Reudiger Jonas</span>
+    <nav aria-label="Musik und Social Media"><a href="https://open.spotify.com/intl-de/artist/5R0znwZeUbywQrbZOLbQo7" target="_blank" rel="noopener">Spotify</a><a href="https://music.apple.com/ru/artist/reudiger-jonas/1720833956" target="_blank" rel="noopener">Apple Music</a><a href="https://soundcloud.com/user-346492315" target="_blank" rel="noopener">SoundCloud</a><a href="https://www.instagram.com/reudigerjonas/" target="_blank" rel="noopener">Instagram</a></nav>
+    <button class="trip-toggle" id="tripToggle" type="button" aria-pressed="false">Hintergrund anhalten</button>
+  </footer>
+</div>
+
+<script src="/assets/site.js"></script>
+<script>
+/* Trippy-Hintergrund anhalten / weiterlaufen lassen */
+const tt=document.getElementById('tripToggle');
+function setTrip(p){document.body.classList.toggle('paused',p);tt.setAttribute('aria-pressed',p);tt.textContent=p?'Hintergrund weiterlaufen lassen':'Hintergrund anhalten';try{localStorage.setItem('rj-trip-paused',p?'1':'');}catch(e){}}
+try{if(localStorage.getItem('rj-trip-paused'))setTrip(true);}catch(e){}
+tt.onclick=()=>setTrip(!document.body.classList.contains('paused'));
+
+</script>
+</body>
+</html>
