@@ -1,8 +1,14 @@
 /* Reudiger Jonas – Musik-Player
-   PLAYLIST HIER PFLEGEN: Titel und Datei (im Ordner /musik/) */
+   PLAYLIST HIER PFLEGEN: Titel und Dateiname der MP3.
+   Die Dateien werden zuerst im Ordner /musik/ gesucht, sonst im Hauptordner des Repositorys. */
 const PLAYLIST = [
-  { title: 'Track 1', src: '/musik/track1.mp3' }
+  { title: 'Projekt 92',    file: 'Projekt 92.mp3' },
+  { title: 'Projekt 104-5', file: 'Projekt 104-5.mp3' },
+  { title: 'Projekt 120-9', file: 'Projekt 120-9.mp3' },
+  { title: 'Projekt 124',   file: 'Projekt 124.mp3' },
+  { title: 'Projekt 125-1', file: 'Projekt 125-1.mp3' }
 ];
+const MUSIK_ORDNER = ['/musik/', '/'];
 
 (function () {
   const bar = document.getElementById('player');
@@ -15,7 +21,17 @@ const PLAYLIST = [
   const fmt = s => isFinite(s) ? Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0') : '0:00';
   let off = false; try { off = localStorage.getItem('rj-music-off') === '1'; } catch (e) {}
 
-  function load(n) { i = (n + PLAYLIST.length) % PLAYLIST.length; audio.src = PLAYLIST[i].src; title.textContent = 'Reudiger Jonas – ' + PLAYLIST[i].title; }
+  let dir = 0;
+  const srcOf = (t, d) => t.src || (MUSIK_ORDNER[d] + encodeURIComponent(t.file));
+  function load(n) { i = (n + PLAYLIST.length) % PLAYLIST.length; audio.src = srcOf(PLAYLIST[i], dir); title.textContent = 'Reudiger Jonas – ' + PLAYLIST[i].title; }
+  /* Datei nicht gefunden: anderen Ordner probieren, sonst zum nächsten Song */
+  let fails = 0;
+  audio.addEventListener('error', () => {
+    const want = started && !audio.paused || started;
+    if (!PLAYLIST[i].src && dir < MUSIK_ORDNER.length - 1) { dir++; audio.src = srcOf(PLAYLIST[i], dir); if (want) play(); return; }
+    if (++fails < PLAYLIST.length) { dir = 0; load(i + 1); if (want) play(); } else title.textContent = 'Songs nicht gefunden – Dateinamen prüfen';
+  });
+  audio.addEventListener('playing', () => { fails = 0; });
   function setState() { const p = !audio.paused; bar.classList.toggle('playing', p); btn.textContent = p ? '❚❚' : '▶'; btn.setAttribute('aria-label', p ? 'Pause' : 'Abspielen'); }
   function play() { started = true; audio.play().then(() => { try { localStorage.removeItem('rj-music-off'); } catch (e) {} }).catch(() => {}); }
   function pause() { audio.pause(); try { localStorage.setItem('rj-music-off', '1'); } catch (e) {} }
