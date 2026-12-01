@@ -2,9 +2,6 @@
    PLAYLIST HIER PFLEGEN: Titel und Dateiname der MP3.
    Die Dateien werden zuerst im Ordner /musik/ gesucht, sonst im Hauptordner des Repositorys. */
 const PLAYLIST = [
-  { title: 'Projekt 92',    file: 'Projekt 92.mp3' },
-  { title: 'Projekt 104-5', file: 'Projekt 104-5.mp3' },
-  { title: 'Projekt 120-9', file: 'Projekt 120-9.mp3' },
   { title: 'Projekt 124',   file: 'Projekt 124.mp3' },
   { title: 'Projekt 125-1', file: 'Projekt 125-1.mp3' }
 ];
